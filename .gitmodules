@@ -1,0 +1,7 @@
+# .gitmodules
+[submodule "src/modA"]
+path = src/modA
+url = https://github.com/hsk/modA
+[submodule "src/modB"]
+path = src/modB
+url = https://github.com/hsk/modB
