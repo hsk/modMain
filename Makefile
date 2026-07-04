@@ -10,6 +10,8 @@ run: all
 ini src/modA/modA.hpp src/modB/modB.hpp:
 	git submodule init
 	git submodule update
+update:
+	git submodule update --remote --merge
 clean:
 	rm -f main.exe
 
