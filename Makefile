@@ -1,5 +1,7 @@
 
-all: src/main.cpp src/modA/modA.hpp src/modB/modB.hpp
+all: main.exe
+
+main.exe: src/main.cpp src/modA/modA.hpp src/modB/modB.hpp
 	g++ src/main.cpp -o main.exe
 
 run: all
