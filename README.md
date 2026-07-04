@@ -1,4 +1,4 @@
-# githubをパッケージシステムとして使う例
+# gitとmakeをパッケージシステムとして使う例
 
 まず、modMain/src/modA/modA.hpp を作っておき、modMain/src/modA を github/hsk/modA のリポジトリにしておきます。
 同様にmodMain/src/modB/modB.hpp を作っておき、modMain/src/modB を github/hsk/modB のリポジトリにしておきます。
